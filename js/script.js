@@ -66,9 +66,10 @@ const PRODUCTS = [
   { id: 'es-coklat-keju', name: 'Es Coklat Keju', category: 'non-juice', image: 'images/products/es-coklat-keju.jpg' },
   { id: 'es-capcin', name: 'Es Capcin', category: 'non-juice', image: 'images/products/es-capcin.jpg' },
 
-  // ================= CEMILAN (4) =================
+  // ================= CEMILAN (5) =================
   { id: 'gronthol-londho-jasuke', name: 'Gronthol Londho (Jasuke)', category: 'cemilan', image: 'images/products/gronthol-londho-jasuke.jpg' },
   { id: 'indomie-telur', name: 'Indomie Telur', category: 'cemilan', image: 'images/products/indomie-telur.jpg' },
+  { id: 'indomie-topping', name: 'Indomie + Topping', category: 'cemilan', image: 'images/products/indomie-topping.jpg' },
   { id: 'penthol-ngosos', name: 'Penthol Ngosos', category: 'cemilan', image: 'images/products/penthol-ngosos.jpg' },
   { id: 'baso-seafood-suki-suki', name: 'Baso Seafood / Suki-Suki', category: 'cemilan', image: 'images/products/baso-seafood-suki-suki.jpg' },
 
@@ -86,7 +87,7 @@ const PRODUCTS = [
 /* =========================================================
    STATE & FALLBACK GAMBAR
    ========================================================= */
-const ASSET_VERSION = '20261206-2';
+const ASSET_VERSION = '20261210';
 
 function withAssetVersion(path) {
   if (!path || path.startsWith('data:')) return path;

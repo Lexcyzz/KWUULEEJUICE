@@ -648,6 +648,8 @@ button {
     cursor: pointer;
     outline: none;
     -webkit-tap-highlight-color: transparent;
+    content-visibility: auto;
+    contain-intrinsic-size: 260px;
     transition: transform 0.22s var(--ease);
     animation: cardFadeIn 0.48s var(--ease) both;
 }

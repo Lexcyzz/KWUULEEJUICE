@@ -87,7 +87,7 @@ const PRODUCTS = [
 /* =========================================================
    STATE & FALLBACK GAMBAR
    ========================================================= */
-const ASSET_VERSION = '20261210';
+const ASSET_VERSION = '20261214';
 
 function withAssetVersion(path) {
   if (!path || path.startsWith('data:')) return path;
@@ -162,6 +162,8 @@ function renderProducts() {
     img.src = withAssetVersion(product.image);
     img.alt = product.name;
     img.loading = 'lazy';
+    img.decoding = 'async';
+    if (index >= 8) img.fetchPriority = 'low';
     img.width = 400;
     img.height = 400;
     img.addEventListener('error', () => handleProductImageError(img, product.name));
